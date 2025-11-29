@@ -60,7 +60,7 @@ public class Lesson_7_junit_5 {
     })
     @Order(4)
     @DisplayName("Сравнение двух целых чисел")
-    void moreThan(int a, int b, String thing) {
+    void comparator(int a, int b, String thing) {
         assertEquals(thing, dothing.compare(a, b));
         System.out.println(dothing.compare(a, b));
     }
